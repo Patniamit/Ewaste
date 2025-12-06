@@ -1,0 +1,217 @@
+is_global = true
+build_property.TargetFramework = net6.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Ewaste_Vs2022
+build_property.RootNamespace = Ewaste_Vs2022
+build_property.ProjectDir = D:\myOffice\myPractice\.netCoreProjects\Ewaste\Ewaste Project in .net Core MVC VS_2022\readymadeProject\Ewaste\Ewaste_Vs2022\
+build_property.RazorLangVersion = 6.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\myOffice\myPractice\.netCoreProjects\Ewaste\Ewaste Project in .net Core MVC VS_2022\readymadeProject\Ewaste\Ewaste_Vs2022
+build_property._RazorSourceGeneratorDebug = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Admin/AdminAddorEditArea.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQWRtaW5BZGRvckVkaXRBcmVhLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Admin/AdminAddorEditMainCategory.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQWRtaW5BZGRvckVkaXRNYWluQ2F0ZWdvcnkuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Admin/AdminAddorEditSubCategory.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQWRtaW5BZGRvckVkaXRTdWJDYXRlZ29yeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Admin/AdminAreaDetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQWRtaW5BcmVhRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Admin/AdminHome.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQWRtaW5Ib21lLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Admin/AdminViewComplainDetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQWRtaW5WaWV3Q29tcGxhaW5EZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Admin/AdminViewFeedbackDetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQWRtaW5WaWV3RmVlZGJhY2tEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Admin/AdminViewMainCategory.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQWRtaW5WaWV3TWFpbkNhdGVnb3J5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Admin/AdminViewOrderDetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQWRtaW5WaWV3T3JkZXJEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Admin/AdminViewSubcategory.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQWRtaW5WaWV3U3ViY2F0ZWdvcnkuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Admin/AdminViewTransporterComplain.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQWRtaW5WaWV3VHJhbnNwb3J0ZXJDb21wbGFpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Admin/AdminViewTransporterDetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQWRtaW5WaWV3VHJhbnNwb3J0ZXJEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Admin/AdminViewTransporterFeedback.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQWRtaW5WaWV3VHJhbnNwb3J0ZXJGZWVkYmFjay5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Admin/AdminViewUserDetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQWRtaW5WaWV3VXNlckRldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Login/About.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9naW5cQWJvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Login/Changepassword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9naW5cQ2hhbmdlcGFzc3dvcmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Login/Contact.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9naW5cQ29udGFjdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Login/Home.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9naW5cSG9tZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Login/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9naW5cTG9naW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Login/Services.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9naW5cU2VydmljZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Login/SignupAsTransporter.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9naW5cU2lnbnVwQXNUcmFuc3BvcnRlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Login/SignupAsUser.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9naW5cU2lnbnVwQXNVc2VyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Shared/_AdminLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9BZG1pbkxheW91dC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Shared/_EwasteLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9Fd2FzdGVMYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Shared/_TransporterLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9UcmFuc3BvcnRlckxheW91dC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Shared/_UserLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9Vc2VyTGF5b3V0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Transporter/TransporterComplain.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhbnNwb3J0ZXJcVHJhbnNwb3J0ZXJDb21wbGFpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Transporter/TransporterComplainPost.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhbnNwb3J0ZXJcVHJhbnNwb3J0ZXJDb21wbGFpblBvc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Transporter/TransporterFeedback.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhbnNwb3J0ZXJcVHJhbnNwb3J0ZXJGZWVkYmFjay5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Transporter/TransporterFeedbackPost.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhbnNwb3J0ZXJcVHJhbnNwb3J0ZXJGZWVkYmFja1Bvc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/Transporter/TransporterHome.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhbnNwb3J0ZXJcVHJhbnNwb3J0ZXJIb21lLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/User/UserComplain.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxVc2VyQ29tcGxhaW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/User/UserComplainPost.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxVc2VyQ29tcGxhaW5Qb3N0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/User/UserEditCartDetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxVc2VyRWRpdENhcnREZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/User/UserFeedback.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxVc2VyRmVlZGJhY2suY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/User/UserFeedbackPost.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxVc2VyRmVlZGJhY2tQb3N0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/User/UserHelp.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxVc2VySGVscC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/User/UserHome.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxVc2VySG9tZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/User/UserInvoiceDetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxVc2VySW52b2ljZURldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/User/UserSCItemAddtocart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxVc2VyU0NJdGVtQWRkdG9jYXJ0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/User/UserSellingFinalizeArea.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxVc2VyU2VsbGluZ0ZpbmFsaXplQXJlYS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/User/UserSellingPaymentMode.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxVc2VyU2VsbGluZ1BheW1lbnRNb2RlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/User/UserSubCateogryDetail.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxVc2VyU3ViQ2F0ZW9ncnlEZXRhaWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/User/UserThanksPage.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxVc2VyVGhhbmtzUGFnZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/User/UserViewMainCategory.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxVc2VyVmlld01haW5DYXRlZ29yeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/User/ViewSellingCartDetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxWaWV3U2VsbGluZ0NhcnREZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/myOffice/myPractice/.netCoreProjects/Ewaste/Ewaste Project in .net Core MVC VS_2022/readymadeProject/Ewaste/Ewaste_Vs2022/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
